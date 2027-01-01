@@ -1,0 +1,3018 @@
+{
+  "fps": 30,
+  "width": 720,
+  "height": 960,
+  "cast": {
+    "hero": {
+      "skin": "#f4c89b",
+      "hair": {
+        "style": "beanie",
+        "color": "#b82428"
+      },
+      "scarf": "#f6ecd8",
+      "outfit": {
+        "torso": {
+          "kind": "varsity",
+          "color": "#d84c20",
+          "strip": "#f8f2e4",
+          "trim": "#242830"
+        },
+        "sleeves": {
+          "color": "#d84c20",
+          "length": 0.9,
+          "cuff": "#f4ecd8"
+        },
+        "legs": {
+          "color": "#26344a",
+          "length": 1.0,
+          "shoes": "#f0ece4"
+        }
+      }
+    },
+    "rival": {
+      "skin": "#dfa97e",
+      "hair": {
+        "style": "spikyTop",
+        "color": "#261c16"
+      },
+      "scarf": "#c8241c",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#226498",
+          "trim": "#d8a83c"
+        },
+        "sleeves": {
+          "color": "#226498",
+          "length": 0.85,
+          "cuff": "#d8a83c"
+        },
+        "legs": {
+          "color": "#38322c",
+          "length": 1.0,
+          "shoes": "#261c16"
+        }
+      }
+    },
+    "guard": {
+      "skin": "#d49a6e",
+      "hair": {
+        "style": "beanie",
+        "color": "#b48232"
+      },
+      "scarf": "#8c2018",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#8e2234",
+          "trim": "#c89a38"
+        },
+        "sleeves": {
+          "color": "#8e2234",
+          "length": 0.8
+        },
+        "legs": {
+          "color": "#3c3028",
+          "length": 1.0,
+          "shoes": "#281e18"
+        }
+      }
+    },
+    "elder": {
+      "skin": "#e6b88e",
+      "hair": {
+        "style": "curly",
+        "color": "#ece8e0"
+      },
+      "scarf": "#9c6e38",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#544438",
+          "trim": "#cca048"
+        },
+        "sleeves": {
+          "color": "#544438",
+          "length": 0.9,
+          "cuff": "#b48838"
+        },
+        "legs": {
+          "color": "#342d26",
+          "length": 1.0,
+          "shoes": "#241d18"
+        }
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "01_veniceCanal",
+      "frames": 110,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 6,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            },
+            {
+              "clip": "shrugOut",
+              "at": 65
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.2,
+              6.2,
+              17.5
+            ],
+            "target": [
+              0.0,
+              4.4,
+              -2.0
+            ]
+          },
+          {
+            "f": 110,
+            "pos": [
+              -1.2,
+              4.6,
+              11.4
+            ],
+            "target": [
+              0.0,
+              3.5,
+              2.0
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02_veniceCanal",
+      "frames": 123,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 123,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 123,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "03_veniceCanal",
+      "frames": 94,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "paddle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 94,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "04_veniceCanal",
+      "frames": 132,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 132,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "05_veniceCanal",
+      "frames": 113,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 113,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "paddle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 113,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "06_veniceCanal",
+      "frames": 102,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "rival",
+          "pos": [
+            0.8,
+            1.8
+          ],
+          "yaw": -20,
+          "prop": "paddle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ],
+          "talk": [
+            [
+              0,
+              7
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              13,
+              20
+            ],
+            [
+              21,
+              30
+            ],
+            [
+              31,
+              39
+            ],
+            [
+              40,
+              47
+            ],
+            [
+              48,
+              56
+            ],
+            [
+              57,
+              64
+            ],
+            [
+              65,
+              71
+            ],
+            [
+              72,
+              85
+            ],
+            [
+              87,
+              101
+            ]
+          ]
+        },
+        {
+          "character": "hero",
+          "pos": [
+            -2.2,
+            2.2
+          ],
+          "yaw": 54,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "magicSwirl",
+          "pos": [
+            0.2,
+            2.2,
+            1.8
+          ],
+          "radius": 2.2
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.2,
+              4.1,
+              9.6
+            ],
+            "target": [
+              0.2,
+              3.8,
+              1.8
+            ]
+          },
+          {
+            "f": 102,
+            "pos": [
+              0.6,
+              4.0,
+              8.2
+            ],
+            "target": [
+              0.4,
+              3.9,
+              1.8
+            ],
+            "ease": "easeOutCubic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07_veniceCanal",
+      "frames": 144,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "panicFlail",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "absolutely_shocked"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "paddle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "panicFlail",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "embers",
+          "area": [
+            -5,
+            -4,
+            5,
+            4
+          ],
+          "count": 42
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 144,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 4,
+            "f1": 48,
+            "ampDeg": [
+              1.2,
+              0.9
+            ],
+            "mode": "random"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.15,
+          "mood": "shocked",
+          "seed": 936
+        }
+      ]
+    },
+    {
+      "id": "08_veniceCanal",
+      "frames": 148,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 148,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rain",
+          "area": [
+            -12,
+            -10,
+            12,
+            10
+          ],
+          "count": 90
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 148,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "09_veniceCanal",
+      "frames": 122,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "paddle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 122,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10_veniceCanal",
+      "frames": 141,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 141,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11_veniceCanal",
+      "frames": 79,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "rival",
+          "pos": [
+            0.8,
+            1.8
+          ],
+          "yaw": -20,
+          "prop": "paddle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "furious_george"
+            }
+          ],
+          "talk": [
+            [
+              0,
+              7
+            ],
+            [
+              8,
+              17
+            ],
+            [
+              18,
+              27
+            ],
+            [
+              28,
+              36
+            ],
+            [
+              37,
+              45
+            ],
+            [
+              47,
+              56
+            ],
+            [
+              57,
+              64
+            ],
+            [
+              64,
+              77
+            ]
+          ]
+        },
+        {
+          "character": "hero",
+          "pos": [
+            -2.2,
+            2.2
+          ],
+          "yaw": 54,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.2,
+              4.1,
+              9.6
+            ],
+            "target": [
+              0.2,
+              3.8,
+              1.8
+            ]
+          },
+          {
+            "f": 79,
+            "pos": [
+              0.6,
+              4.0,
+              8.2
+            ],
+            "target": [
+              0.4,
+              3.9,
+              1.8
+            ],
+            "ease": "easeOutCubic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "12_veniceCanal",
+      "frames": 70,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 70,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "13_veniceCanal",
+      "frames": 99,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "paddle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 99,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "14_veniceCanal",
+      "frames": 143,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "PEACH_HIGHKEY",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 143,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rain",
+          "area": [
+            -12,
+            -10,
+            12,
+            10
+          ],
+          "count": 90
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 143,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "15_veniceCanal",
+      "frames": 126,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -0.8,
+            1.2
+          ],
+          "yaw": 14,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "propDrop": {
+            "dropAt": 30,
+            "vx": 2.1,
+            "vz": 3.0,
+            "vy": 5.2,
+            "bounces": 2,
+            "landY": 0.0,
+            "wallZ": 5.6
+          },
+          "clips": [
+            {
+              "clip": "tripFall",
+              "at": 24
+            },
+            {
+              "clip": "panicFlail",
+              "at": 34
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "absolutely_shocked"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            3.2,
+            0.2
+          ],
+          "yaw": -42,
+          "prop": "paddle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "wishShiver",
+              "at": 30
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dustPuff",
+          "pos": [
+            0.6,
+            0.3,
+            3.0
+          ],
+          "start": 48
+        }
+      ],
+      "camera": {
+        "fov": 49,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              3.8,
+              4.8,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.2,
+              1.6
+            ]
+          },
+          {
+            "f": 126,
+            "pos": [
+              3.0,
+              2.4,
+              9.2
+            ],
+            "target": [
+              1.0,
+              1.2,
+              3.2
+            ],
+            "ease": "easeOutCubic"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 46,
+            "f1": 68,
+            "ampDeg": [
+              1.3,
+              1.0
+            ],
+            "mode": "random"
+          }
+        ]
+      }
+    },
+    {
+      "id": "16_veniceCanal",
+      "frames": 110,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -0.8,
+            2.0
+          ],
+          "standY": 0.0,
+          "yaw": 12,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "armsUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.8,
+            1.6
+          ],
+          "yaw": -45,
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 15
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            },
+            {
+              "shape": "crate",
+              "pos": [
+                -0.8,
+                0,
+                2.0
+              ],
+              "size": [
+                2.6,
+                2.0,
+                2.6
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 47,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.4,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.4,
+              3.6,
+              1.8
+            ]
+          },
+          {
+            "f": 110,
+            "pos": [
+              -0.6,
+              5.2,
+              10.4
+            ],
+            "target": [
+              0.2,
+              4.2,
+              1.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "17_veniceCanal",
+      "frames": 118,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "rival",
+          "pos": [
+            0.8,
+            1.8
+          ],
+          "yaw": -20,
+          "prop": "paddle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "furious_george"
+            }
+          ],
+          "talk": [
+            [
+              0,
+              4
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              13,
+              19
+            ],
+            [
+              20,
+              26
+            ],
+            [
+              27,
+              34
+            ],
+            [
+              35,
+              43
+            ],
+            [
+              44,
+              49
+            ],
+            [
+              50,
+              59
+            ],
+            [
+              60,
+              67
+            ],
+            [
+              68,
+              75
+            ],
+            [
+              76,
+              84
+            ],
+            [
+              85,
+              95
+            ],
+            [
+              97,
+              102
+            ],
+            [
+              103,
+              116
+            ]
+          ]
+        },
+        {
+          "character": "hero",
+          "pos": [
+            -2.2,
+            2.2
+          ],
+          "yaw": 54,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.2,
+              4.1,
+              9.6
+            ],
+            "target": [
+              0.2,
+              3.8,
+              1.8
+            ]
+          },
+          {
+            "f": 118,
+            "pos": [
+              0.6,
+              4.0,
+              8.2
+            ],
+            "target": [
+              0.4,
+              3.9,
+              1.8
+            ],
+            "ease": "easeOutCubic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "18_veniceCanal",
+      "frames": 146,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "laughBounce",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 146,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.85,
+          "spears": 0.15,
+          "mood": "smile",
+          "seed": 947
+        }
+      ]
+    },
+    {
+      "id": "19_veniceCanal",
+      "frames": 114,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "paddle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "furious_george"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 114,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20_veniceCanal",
+      "frames": 231,
+      "set": "veniceCanal",
+      "setParams": {
+        "variant": "venice"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            3.2
+          ],
+          "standY": 2.0,
+          "yaw": 0,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "paddle",
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            -3.4,
+            2.4
+          ],
+          "yaw": 36,
+          "clips": [
+            {
+              "clip": "laughBounce",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "glee"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            3.4,
+            2.4
+          ],
+          "yaw": -36,
+          "prop": "paddle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 8
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "kayak",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            },
+            {
+              "shape": "crate",
+              "pos": [
+                0.0,
+                0,
+                3.2
+              ],
+              "size": [
+                2.8,
+                2.0,
+                2.8
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 52,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.0,
+              5.4,
+              13.5
+            ],
+            "target": [
+              0.0,
+              4.6,
+              2.4
+            ]
+          },
+          {
+            "f": 231,
+            "pos": [
+              0.0,
+              8.6,
+              21.5
+            ],
+            "target": [
+              0.0,
+              5.2,
+              -2.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "water",
+          "count": 34,
+          "area": [
+            -11.5,
+            -5.5,
+            11.5,
+            1.0
+          ],
+          "facing": 0,
+          "cheer": 0.9,
+          "spears": 0.25,
+          "seed": 530
+        }
+      ]
+    }
+  ]
+}
